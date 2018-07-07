@@ -7,7 +7,7 @@
 
 ## Further along
 
-- [A brief description of internals](./deep/internals-brief)
+- [A brief description of internals](./A-brief-description-of-internals)
 - [Leaks in the abstraction: what you need to know](./deep/leaks-in-the-abstraction)
 
 ## Patterns
