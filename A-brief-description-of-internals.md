@@ -2,7 +2,7 @@ Notify really has two interfaces: the frontend, with which most people interact,
 
 Inside the box, there are several components and layers:
 
-1. Lives directly wraps a single backend, and is what provides the backend interface. It is responsible for hooking up event streams to a backend when it's live, and keeping them ready when it's not. A Life is stateful, a Backend is not, and that is where that difference is managed.
+1. Lives directly wrap a single backend, and are what provides the backend interface. They are responsible for hooking up event streams to a backend when it's live, and keeping them ready when it's not. A Life is stateful, a Backend is not, and that is where that difference is managed.
 
 2. The Manager allocates Lives as supported by the platform, and then commands those lives to watch paths or not. It receives events from any and all Lives, and builds a single stream to be consumed from them all. It also starts and hooks up Middlewares as needed.
 
