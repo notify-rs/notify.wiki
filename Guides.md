@@ -1,23 +1,23 @@
 ## Getting started
 
 - **[Install and basic use](..#installation)**
-- [Working with events: filtering, debouncing, best practices]()
-- [Working with errors: when starting, and when streaming]()
-- [Future-less interface]()
+- [Working with events: filtering, debouncing, best practices](./getting-started/events)
+- [Working with errors: when starting, and when streaming](./getting-started/errors)
+- [Future-less interface](./getting-started/futureless)
 
 ## Further along
 
-- [A brief description of internals]()
-- [Leaks in the abstraction: what you need to know]()
+- [A brief description of internals](./deep/internals-brief)
+- [Leaks in the abstraction: what you need to know](./deep/leaks-in-the-abstraction)
 
 ## Patterns
 
-- [Debouncing and throttling]()
-- [Tracking context across changes]()
+- [Debouncing and throttling](./patterns/debouncing)
+- [Tracking context across changes](./patterns/tracking)
 
 ## Details and development
 
-- [Writing a Backend]()
-- [A dive into internals]()
-- [Using low-level interfaces]()
-- [Experimental features]()
+- [Writing a Backend](./deep/writing-a-backend)
+- [A dive into internals](./deep/internals-dive)
+- [Using low-level interfaces](./deep/low-level-interfaces)
+- [Experimental features](./deep/experimental)
