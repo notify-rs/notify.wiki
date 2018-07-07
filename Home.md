@@ -1,1 +1,1 @@
-Welcome to the notify wiki!
+You probably want the **[Guides](./Guides)**.
