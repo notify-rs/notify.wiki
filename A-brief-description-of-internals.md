@@ -1,4 +1,4 @@
-Notify really has two interfaces: the frontend, with which most people interact, and the backend, which is the purview of implementors. Notify specifies what a backend should do, and what it will be provided. It then manages backends to provide its frontend interface.
+Notify really is a box with two interfaces: the frontend, with which most people interact, and the backend, which is the purview of implementors. Notify specifies what a backend should do, and what it will be provided. It then manages backends to provide its frontend interface.
 
 Inside the box, there are several components and layers:
 
