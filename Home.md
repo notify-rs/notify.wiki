@@ -22,4 +22,4 @@ _These guides and articles are incomplete and will apply only to v5._
 - [Writing a Backend](./deep/writing-a-backend)
 - [A dive into internals](./deep/internals-dive)
 - [Using low-level interfaces](./deep/low-level-interfaces)
-- _[All articles about internals](./Internal)_
+- _[All articles about internals](./Internals)_
