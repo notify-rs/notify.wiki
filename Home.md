@@ -1,4 +1,4 @@
-_These guides and articles are incomplete and will apply only to v5._
+_These guides and articles are a work in progress and when finished will apply only to v5._
 
 ## Getting started
 
