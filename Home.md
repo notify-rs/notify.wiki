@@ -11,7 +11,7 @@ _These guides and articles are a work in progress and when finished will apply o
 
 - [A brief description of internals](./A-brief-description-of-internals)
 - [Leaks in the abstraction: what you need to know](./deep/leaks-in-the-abstraction)
-- **[The Contributing Guide](../../blob/next/CONTRIBUTING.md)**
+- **[The Contributing Guide](../blob/next/CONTRIBUTING.md)**
 
 ## Patterns
 
