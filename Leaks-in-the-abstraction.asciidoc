@@ -7,7 +7,9 @@ Filesystem notification platforms are each very different from each other. They 
 
 Naturally, https://en.wikipedia.org/wiki/Leaky_abstraction[as is law], this abstraction leaks.
 
-This page is not a comprehensive list, because no such list exists, but it tries. It includes leaks from both built-in and external components, and even includes details on components not yet written (so take care while reading: just because a section might indicate a solution to your problem, doesn't mean the component providing that solution is available right now). You need not read through all of them, but if you're building a tool using Notify, it is almost guaranteed that at some point or other, one of _your_ users will encounter a leak. You may as well be prepared.
+This page is not a comprehensive list, because no such list exists, but it tries. It includes leaks from both built-in and external components, and even includes details on components not yet written (so take care while reading: just because a section might indicate a solution to your problem, doesn't mean the component providing that solution is available right now).
+
+You need not read through all of them, but if you're building a tool using Notify, it is almost guaranteed that at some point or other, one of _your_ users will encounter a leak. You may as well be prepared.
 
 == General edge cases
 
