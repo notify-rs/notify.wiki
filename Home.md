@@ -10,7 +10,7 @@ _These guides and articles are a work in progress and when finished will apply o
 ## Further along
 
 - [x] [A brief description of internals](./A-brief-description-of-internals)
-- [ ] [Leaks in the abstraction: what you need to know](./Leaks-in-the-abstraction)
+- [x] [Leaks in the abstraction: what you need to know](./Leaks-in-the-abstraction)
 - [x] [Well-known event attributes, and not so well-known ones](./Well-Known-Event-Attrs)
 - [x] **[The Contributing Guide](../blob/next/CONTRIBUTING.md)**
 
