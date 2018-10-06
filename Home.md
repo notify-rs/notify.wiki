@@ -2,26 +2,26 @@ _These guides and articles are a work in progress and when finished will apply o
 
 ## Getting started
 
-- **[Install and basic use](..#installation)**
-- [Working with events: filtering, debouncing, best practices](./Working-with-events)
-- [Working with errors: when starting, and when streaming](./Working-with-errors)
-- [Future-less interface](./Futureless-interface)
+- [ ] **[Install and basic use](..#installation)**
+- [ ] [Working with events: filtering, debouncing, best practices](./Working-with-events)
+- [ ] [Working with errors: when starting, and when streaming](./Working-with-errors)
+- [ ] [Future-less interface](./Futureless-interface)
 
 ## Further along
 
-- [A brief description of internals](./A-brief-description-of-internals)
-- [Leaks in the abstraction: what you need to know](./Leaks-in-the-abstraction)
-- [Well-known event attributes, and not so well-known ones](./Well-Known-Event-Attrs)
-- **[The Contributing Guide](../blob/next/CONTRIBUTING.md)**
+- [x] [A brief description of internals](./A-brief-description-of-internals)
+- [ ] [Leaks in the abstraction: what you need to know](./Leaks-in-the-abstraction)
+- [x] [Well-known event attributes, and not so well-known ones](./Well-Known-Event-Attrs)
+- [x] **[The Contributing Guide](../blob/next/CONTRIBUTING.md)**
 
 ## Patterns
 
-- [Debouncing and throttling](./Debouncing)
-- [Tracking context across changes](./Tracking-context)
+- [ ] [Debouncing and throttling](./Debouncing)
+- [ ] [Tracking context across changes](./Tracking-context)
 
 ## Details and development
 
-- [Writing a Backend](./Writing-a-Backend)
-- [A dive into internals](./A-dive-into-internals)
-- [Using low-level interfaces](./Low-level-interfaces)
+- [ ] [Writing a Backend](./Writing-a-Backend)
+- [ ] [A dive into internals](./A-dive-into-internals)
+- [ ] [Using low-level interfaces](./Low-level-interfaces)
 - _[All articles about internals](./Internals)_
