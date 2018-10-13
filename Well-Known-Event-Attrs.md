@@ -7,6 +7,7 @@ Events have an `attrs` field that’s an [AnyMap](http://docs.rs/anymap). Within
 | `Tracker(usize)` | Tracking ID for related events. | TBC |
 | `Info(String)` | Extended information for `Other` event kinds. | TBC |
 | `Source(String)` | Source of the event. | TBC |
+| `TypeId` | Used internally: `TypeId` of the `Backend` that generated this event. ||
 
 ## Not well known
 
