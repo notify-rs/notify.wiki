@@ -2,7 +2,17 @@
 :toc: preamble
 :toc-title:
 
-TBD
+Notify Backends are used to produce events about a given set of filesystem objects. They do this either directly by polling the filesystem, or by wrapping some platform that provides these events. For example, many modern OSes have a kernel facility for this purpose, and some specialised filesystems may also have their own.
+
+A Notify backend only needs to implement as much as its underlying mechanism is capable, and does not need to fill in for stuff it can't do. That's Notify's job. The backend's job is to watch stuff.
+
+If you're reading this, you probably want to write your own backend, for play or for serious (or for serious play). Notify mandates a fairly strict interface for backends, both through typing and through expected semantics. There's also various other things one needs to consider when implementing a backend. This document's job is to guide you along this process.
+
+Don't worry: it's not as hard as it sounds! You don't need to be awesome at Rust, or to know a lot about your platform, or even to understand how Notify works under the scenes. While I wouldn't recommend it for an absolute beginner, Notify's approach was _designed_ to be easy on its backend developers. And if you do get stuck, please reach out for help!
+
+Remaining TODO:
+
+- [ ] Cargo-generate template
 
 == Getting started
 
