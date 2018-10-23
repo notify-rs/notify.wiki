@@ -4,7 +4,53 @@
 
 TBD
 
-== More considerations
+== Getting started
+
+=== Set up
+
+- Rust
+- Cargo
+- Cargo-generate template
+
+=== Do the reading
+
+- Streams
+- Tokio
+- Your chosen platform's docs
+- This guide + notify docs
+
+=== Base code explainer
+
+[source,rust]
+----
+extern crate notify_backend as backend;
+
+use backend::prelude::*; // <1>
+
+pub struct YourBackend {
+    // <2>
+}
+
+impl Backend for YourBackend { // <3>
+}
+
+impl Stream for YourBackend { // <4>
+}
+----
+<1> With
+<2> code
+<3> listing
+<4> callouts
+
+=== Testing and testing
+
+(Testing as in plugging it in a notify sample and playing around, and testing as in writing tests + the compliance tests.)
+
+== The details
+
+=== Event system
+
+==== Kind quick reference
 
 === Backpressure, queue overflow, and the Buffer
 
@@ -29,7 +75,8 @@ The default capacity of `Buffer` is 16KiB divided by the size of `Event` on the 
 
 However, in the overflow scenarios discussed above, a much larger limit may be chosen. You'll need to balance memory consumption against how event production and the risks over overflow. Keep in mind that the `Event` size does not include pathnames nor attribute data — those can add up dramatically. For example, if the average path length is 80, a full `Buffer` with capacity set to 10'000 would use 1.3MiB! instead of what one could naively expect to be 560KiB.
 
-```rust
+[source,rust]
+----
 // Buffer is not part of the backend prelude, so you need to import it:
 use backend::Buffer;
 
@@ -59,4 +106,20 @@ impl Stream for YourBackend {
         self.buffer.poll()
     }
 }
-```
+----
+
+== Finishing up
+
+=== Crate publishing
+
+(or leaving it as a repo crate)
+
+=== Advertising
+
+- Telling us (twitter, email)
+- Putting it up on the wiki
+- Telling the world (reddit, twitter)
+
+=== Making it official
+
+Only for really polished and general-interest backends. Criteria, process, etc.
