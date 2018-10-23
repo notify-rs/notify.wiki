@@ -1,6 +1,7 @@
-Notify v5's first alpha is out.
-Notify v5's beta is out.
-Notify v5 is out.
+~~Notify v5's first alpha is out.~~
+~~Notify v5's beta is out.~~
+~~Notify v5 is out.~~
+None of these yet, this is a draft.
 
 If you don't particularly care more about why v5 _is_ and why I think it's cool, then just know that it's easier for _you_ to use, better for _your users_, and vastly more maintainable for _me_. However, it is a fairly severe break, so upgrade may not be simple. Details are on the repo and extensive documentation.
 
