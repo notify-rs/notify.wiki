@@ -2,6 +2,7 @@ _These guides and articles are a work in progress and when finished will apply o
 
 ## Getting started
 
+- [x] **[Presentation and announce](./Presentation)**
 - [ ] **[Install and basic use](..#installation)**
 - [ ] [Working with events: filtering, debouncing, best practices](./Working-with-events)
 - [ ] [Working with errors: when starting, and when streaming](./Working-with-errors)
