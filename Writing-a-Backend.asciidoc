@@ -24,10 +24,12 @@ Remaining TODO:
 
 === Do the reading
 
-- Streams
-- Tokio
-- Your chosen platform's docs
-- This guide + notify docs
+. This guide + notify docs, especially:
+    - The Notify presentation
+    - This guide's Rust streams primer
+    - The "Notify Lingo" wiki page
+. Streams trait documentation
+. Your chosen platform's docs
 
 === Base code explainer
 
@@ -61,6 +63,8 @@ impl Stream for YourBackend { // <4>
 === The Event struct
 
 === Event kind quick reference
+
+=== Intro to Rust streams
 
 === Backpressure, queue overflow, and the Buffer
 
@@ -117,6 +121,8 @@ impl Stream for YourBackend {
     }
 }
 ----
+
+=== Event driver: what, why, common patterns
 
 == Finishing up
 
