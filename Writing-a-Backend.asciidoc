@@ -58,9 +58,9 @@ impl Stream for YourBackend { // <4>
 
 == The details
 
-=== Event system
+=== The Event struct
 
-==== Kind quick reference
+=== Event kind quick reference
 
 === Backpressure, queue overflow, and the Buffer
 
