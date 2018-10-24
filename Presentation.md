@@ -9,11 +9,11 @@ If you don't particularly care more about why v5 _is_ and why I think it's cool,
 - https://github.com/passcod/notify/wiki
 - https://docs.rs/notify
 
-> 🚨 This is the first alpha release, so you may try it, but I recommend **not to use it in published code yet**, unless you a) like living on the edge, b) don't mind unfinished or broken parts, c) want to help develop it. The backend interface is expected to be close to stable, and other components will get there as more alphas ship.
+> ~~🚨 This is the first alpha release, so you may try it, but I recommend **not to use it in published code yet**, unless you a) like living on the edge, b) don't mind unfinished or broken parts, c) want to help develop it. The backend interface is expected to be close to stable, and other components will get there as more alphas ship.~~
 
-> 🚦 This is the beta release. All interfaces are considered to be ready, and unless critical defects are found, this is what will ship. Consider this the final trial. If you're starting a new project, I recommend using it.
+> ~~🚦 This is the beta release. All interfaces are considered to be ready, and unless critical defects are found, this is what will ship. Consider this the final trial. If you're starting a new project, I recommend using it.~~
 
-> 💚 This is the stable release. Semver is now in effect, and confidence is high. If you were holding out before, now's the time! 🚀
+> ~~💚 This is the stable release. Semver is now in effect, and confidence is high. If you were holding out before, now's the time! 🚀~~
 
 If you're interested in more or merely curious, though, read on!
 
