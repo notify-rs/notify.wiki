@@ -10,17 +10,13 @@ If you're reading this, you probably want to write your own backend, for play or
 
 Don't worry: it's not as hard as it sounds! You don't need to be awesome at Rust, or to know a lot about your platform, or even to understand how Notify works under the scenes. While I wouldn't recommend it for an absolute beginner, Notify's approach was _designed_ to be easy on its backend developers. And if you do get stuck, please reach out for help!
 
-Remaining TODO:
-
-- [ ] Cargo-generate template
-
 == Getting started
 
 === Set up
 
 - Rust
 - Cargo
-- Cargo-generate template
+- Cargo-generate template: https://github.com/passcod/notify-backend-template
 
 === Do the reading
 
