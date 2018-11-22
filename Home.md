@@ -7,6 +7,7 @@ _These guides and articles are a work in progress and when finished will apply o
 - [ ] [Working with events: filtering, debouncing, best practices](./Working-with-events)
 - [ ] [Working with errors: when starting, and when streaming](./Working-with-errors)
 - [ ] [Future-less interface](./Futureless-interface)
+- [ ] **[Updating your code from previous versions](./Updating-your-code)**
 
 ## Further along
 
