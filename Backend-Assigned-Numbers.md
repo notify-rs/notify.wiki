@@ -1,5 +1,7 @@
 Backends have a machine name, three `u8` integers, often represented in dotted form, like `123.45.6`, that identify and categorise the backend.
 
+### Spec
+
 - the first int is the class. Values 0-9 and 128-255 are reserved. 127 is for development.
    10 is for private "individual" use. 100 is for private "organisational" use. 101-126 is
    the "free use" public zone. 11-99 is the assignable zone:
@@ -16,9 +18,23 @@ Backends have a machine name, three `u8` integers, often represented in dotted f
 
  - the third int is the individual. Values 0 and 255 are reserved, no other restriction.
 
-### For development
+### Guide
+
+#### For development
 
 Use `127.1.1`. If that conflicts, increase the last number as needed.
+
+#### For third parties releasing backends publicly
+
+Pick a number in the 101-126 "free use" range, or open an issue requesting assignment.
+
+#### For third-parties releasing backends privately
+
+Use class 100: organisation private range.
+
+#### For people using custom backends only themselves
+
+Use class 10: individual private range.
 
 ### Assigned numbers
 
