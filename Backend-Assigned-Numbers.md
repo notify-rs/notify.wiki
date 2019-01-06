@@ -24,7 +24,7 @@ Backends have a machine name, three `u8` integers, often represented in dotted f
 
 Use `127.1.1`. If that conflicts, increase the last number as needed.
 
-#### For third parties releasing backends publicly
+#### For third-parties releasing backends publicly
 
 Pick a number in the 101-126 "free use" range, or open an issue requesting assignment.
 
