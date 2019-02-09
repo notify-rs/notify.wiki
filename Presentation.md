@@ -1,9 +1,9 @@
-~~Notify v5's first alpha is out.~~
-~~Notify v5's beta is out.~~
-~~Notify v5 is out.~~
+~~Notify vNext's first alpha is out.~~
+~~Notify vN's beta is out.~~
+~~Notify vN is out.~~
 None of these yet, this is a draft.
 
-If you don't particularly care more about why v5 _is_ and why I think it's cool, then just know that it's easier for _you_ to use, better for _your users_, and vastly more maintainable for _me_. However, it is a fairly severe break, so upgrade may not be simple. Details are on the repo and extensive documentation.
+If you don't particularly care more about why vNext _is_ and why I think it's cool, then just know that it's easier for _you_ to use, better for _your users_, and vastly more maintainable for _me_. However, it is a fairly severe break, so upgrade may not be simple. Details are on the repo and extensive documentation.
 
 - https://github.com/passcod/notify
 - https://github.com/passcod/notify/wiki
@@ -33,7 +33,7 @@ Everything makes it hard to abstract the systems into something remotely coheren
 
 Fortunately, **filesystems are mostly similar**, from the end-user’s perspective. They have files and folders. Files can be read and written, and sometimes executed. Files and folders have names, and some amount of metadata. Files and folders are **created**, **modified**, **deleted**, **accessed**.
 
-So the foundation of Notify v5 is recognising this truth and redesigning the event system from that standing. Notify events have a _kind_, which is a hierarchical classification of both what generally the event is, and what exactly it’s about. Three examples:
+So the foundation of Notify vNext is recognising this truth and redesigning the event system from that standing. Notify events have a _kind_, which is a hierarchical classification of both what generally the event is, and what exactly it’s about. Three examples:
 
 - `Modify(Data(Size))` tells us the data of an object was modified, and we know that because its size changed.
 - `Create(Folder)` tells us a folder was created.
@@ -43,13 +43,13 @@ That classification allows a consumer to quickly filter what they’re looking f
 
 Notify events also carry the path the event concerns, and an arbitrary metadata bin to store related rich information, where available (such as a reference to the process that made the change, how the event was collected, or additional known precisions to the event that don’t fit in the classification).
 
-That’s the event problem solved. The second problem Notify v4 and many other such wrappers have is _fallback_. When the platform doesn’t have a native API to gather the relevant events, we must fall back to polling. That is simple enough to do. However, a related issue is runtime fallback: what if we know that the platform has a native API, but upon querying it we observe it’s not available, or at capacity, or some other thing makes it useless for us?
+That’s the event problem solved. The second problem the current/previous Notify and many other such wrappers have is _fallback_. When the platform doesn’t have a native API to gather the relevant events, we must fall back to polling. That is simple enough to do. However, a related issue is runtime fallback: what if we know that the platform has a native API, but upon querying it we observe it’s not available, or at capacity, or some other thing makes it useless for us?
 
 This is a frequent issue with inotify, because the number of watches is limited, and that limit is fairly low by default (to keep kernel memory manageable). Right now, consumers look for that error themselves and fall back to polling on their own. Often, they fall back for the entire set of paths they want to watch.
 
-A more clever approach, and that is what Notify v5 does, is to manage the selection of event sources (“backends”) internally and not bother the user unless it really is impossible to watch a path. Notify itself watches for that error and falls back.
+A more clever approach, and that is what Notify vNext does, is to manage the selection of event sources (“backends”) internally and not bother the user unless it really is impossible to watch a path. Notify itself watches for that error and falls back.
 
-And that opens up interesting avenues: for one, there’s no need to fall back for the entire set of paths we want to watch. If inotify has enough capacity, we can use that for a set of paths, and use polling for the remainder. For another, we can use more than two backends at once. macOS has two kernel APIs. Linux has a staggering _four_. They all have different capabilities and restrictions, but if they’re available, nothing stops us from using them _all_, _at once_. For last, and as an example, inotify being at capacity _now_ does not mean it always will be: we can check again later and switch back some of the watch set to the more efficient backend as it becomes available.
+And that opens up interesting avenues: for one, there’s no need to fall back for the entire set of paths we want to watch. If inotify has enough capacity, we can use that for a set of paths, and use polling for the remainder. For another, we can use more than two backends at once. macOS has two kernel APIs. Linux has a staggering _five_. They all have different capabilities and restrictions, but if they’re available, nothing stops us from using them _all_, _at once_. For last, and as an example, inotify being at capacity _now_ does not mean it always will be: we can check again later and switch back some of the watch set to the more efficient backend as it becomes available.
 
 (Notify currently does some of the first, and some of the second, and the third not actively, but all that’s there to explore further in the future.)
 
@@ -65,4 +65,4 @@ That’s how it works. At the end of the day, it’s definitely a more complicat
 - Lots of potential. There’s many super-exciting things to explore, that the architecture encourages, rather than stifling customisation or expansion.
 - Maintainability. It is more modular, and the pieces are less complex. A key driver for the design was how it compartmentalises domain knowledge and contains the effect any piece, special or banal, has on the rest.
 
-I hope that was an interesting overview, and that you enjoy using Notify v5!
+I hope that was an interesting overview, and that you enjoy using Notify vNext!
