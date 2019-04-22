@@ -1,7 +1,7 @@
 ## Getting started
 
 - **[Install and basic use](..#installation)**
-- **[Updating from 4.0 to 5.0](./Upgrading-from-4.0-to-5.0)**
+- [Updating from 4.0 to 5.0](./Upgrading-from-4.0-to-5.0)
 
 ## Further along
 
