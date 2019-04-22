@@ -1,3 +1,5 @@
+_Note that this documentation is not valid for 4.0 and lower. This notice will be removed once 5.0 is out._
+
 ## Getting started
 
 - **[Install and basic use](..#installation)**
