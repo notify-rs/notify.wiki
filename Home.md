@@ -1,4 +1,4 @@
-_Note that this documentation is not valid for 4.0 and lower. This notice will be removed once 5.0 lands._
+_Note: this documentation is not valid for 4.0 and lower. This notice will be removed once 5.0 lands._
 
 ## Getting started
 
