@@ -14,9 +14,9 @@ Every level has two special categories:
 - `Any`, which indicates that the event may be any of the possibilities of this level, and it is not known which;
 - `Other`, which indicates that the event is not any of the defined possibilities at this level, but it is known which. In that case, the event will have an `Info(String)` attribute with a short description.
 
-The top-level `Other` is even more special in that it indicates events _about the watching itself_, i.e. meta-events. These are described later and in most cases should either be entirely ignored or handled on a case-by-case basis. In imprecise mode, `Any` and `Other` are the only two event kinds available: `Any` to indicate a filesystem change, `Other` to indicate a meta change.
+The top-level `Other` is even more special in that it indicates events _about the watching itself_, i.e. meta-events. These are described later and in most cases should either be entirely ignored or handled on a case-by-case basis. In imprecise mode, `EventKind::Any` and `EventKind::Other` are the only two event kinds available: `Any` to indicate a filesystem change, `Other` to indicate a meta change.
 
-The event classification may change, and it is best to refer to [the API docs]() (TODO), but at time of writing it looks like this (note that the `Any`/`Other` categories at each level are left out):
+The event classification may change, and it is best to refer to [the API docs]() (TODO: link), but at time of writing it looks like this (note that the `Any`/`Other` categories at each level are left out):
 
 - Access
   - Read
@@ -70,15 +70,15 @@ if event.kind.is_remove() {}
 if event.kind.is_other() {}
 ```
 
-For full detail about what each variant is meant for, refer to the API docs.
+For full detail about what each variant is meant for, refer to [the API docs].
 
-Beyond their **kind**, events refer to zero or more **paths** (order may be significant), and have zero or more **attributes**. These attributes can be arbitrary data, of which some types are ["well-known"](./Well-Known-Event-Attrs), and standardised in Notify. Of these, the `Info` and the `Flag` types are relevant here:
+Beyond their **kind**, events refer to zero or more **paths** (order may be significant), and have zero or more **attributes**. These attributes can be arbitrary data, of which some types are ["well-known"](./Well-Known-Event-Attrs), and standardised in Notify. Of these, the `Info` and `Flag` types are relevant here:
 
 - `Info` may contain a free-form string offering more detail on the particular event. This is especially relevant for `Other` kinds.
-- `Flag` denotes some specific mutually-exclusive (events cannot have two flags) meta-information. This may have expanded (refer to the API docs!) but as of writing:
+- `Flag` denotes some specific mutually-exclusive (events cannot have two flags) meta-information. This may have expanded (refer to [the API docs]!) but as of writing:
   - `Flag::Notice` is used for events emitted as part of the [`NoticeEvents`](./Configuration#NoticeEvents) option.
   - `Flag::Ongoing` is used for events emitted as part of the [`OngoingEvents`](./Configuration#OngoingEvents) option.
-  - `Flag::Rescan` is used to indicate that some events may have been missed (see details on the API docs).
+  - `Flag::Rescan` is used to indicate that some events may have been missed (see [details on the API docs]).
 
 Note especially that an `Other` event may have a `Flag` and no `Info`, or even nothing at all (though that is likely a bug): write your code carefully to cope.
 
@@ -88,7 +88,7 @@ The rest of this page is dedicated to documenting the behaviour of specific plat
 
 Within each section, behaviours are numbered to be easily referenced, and not for ordering (please do not change their order! strike out entries that need removal instead of deleting them).
 
-What is _not_ documented here is standard behaviour (described in the API docs). One particular way this manifests is that inotify on Linux is currently the only platform to produce `Access` events, and only for `Access(Close(Write))`. However, that is within the bounds of "standard behaviour" and only made explicit here for clarity (and as a useful exemplar).
+What is _not_ documented here is standard behaviour (described in [the API docs]). One particular way this manifests is that inotify on Linux is currently the only platform to produce `Access` events, and only for `Access(Close(Write))`. However, that is within the bounds of "standard behaviour" and only made explicit here for clarity (and as a useful exemplar).
 
 Some common terminology:
 - A "watch" refers to a `Watcher::watch` call, and the abstract entity that it creates, which monitors an object or subtree.
