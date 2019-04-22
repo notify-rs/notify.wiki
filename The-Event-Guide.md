@@ -88,7 +88,7 @@ The rest of this page is dedicated to documenting the behaviour of specific plat
 
 Within each section, behaviours are numbered to be easily referenced, and not for ordering (please do not change their order! strike out entries that need removal instead of deleting them).
 
-What is _not_ documented here is standard behaviour (described in [the API docs]). One particular way this manifests is that inotify on Linux is currently the only platform to produce `Access` events, and only for `Access(Close(Write))`. However, that is within the bounds of "standard behaviour" and only made explicit here for clarity (and as a useful exemplar).
+What is _not_ documented here is standard behaviour (described in [the API docs]).
 
 Some common terminology:
 - A "watch" refers to a `Watcher::watch` call, and the abstract entity that it creates, which monitors an object or subtree.
@@ -117,10 +117,11 @@ Some common terminology:
 
 ### Linux — inotify
 
-1. If a watched object is removed, its watch is ended.
-2. A rename with both the source and destination paths inside a watched directory produces a `Modify(Name(From))` and a `Modify(Name(To))` in immediate mode, and a single `Modify(Name(Both))` in debounced mode. Both events have a `Tracker` attribute set to the same value.
-3. A rename with only the source inside a watched directory produces a `Remove` event.
-4. A rename with only the destination inside a watched directory produces a `Create` event.
-5. If a watched object is renamed, a `Modify(Name)` is produced, and the directory continues to be watched. New events will be prefixed by the old path.
-6. If the parent of a watched object is renamed, the watch will continue. New events will be prefixed by the old path.
-7. If the platform indicates that the kernel queue overflowed, a meta-event with the `Rescan` flag is produced.
+1. This platform emits some access events.
+2. If a watched object is removed, its watch is ended.
+3. A rename with both the source and destination paths inside a watched directory produces a `Modify(Name(From))` and a `Modify(Name(To))` in immediate mode, and a single `Modify(Name(Both))` in debounced mode. Both events have a `Tracker` attribute set to the same value.
+4. A rename with only the source inside a watched directory produces a `Remove` event.
+5. A rename with only the destination inside a watched directory produces a `Create` event.
+6. If a watched object is renamed, a `Modify(Name)` is produced, and the directory continues to be watched. New events will be prefixed by the old path.
+7. If the parent of a watched object is renamed, the watch will continue. New events will be prefixed by the old path.
+8. If the platform indicates that the kernel queue overflowed, a meta-event with the `Rescan` flag is produced.
