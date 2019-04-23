@@ -76,8 +76,8 @@ Beyond their **kind**, events refer to zero or more **paths** (order may be sign
 
 - `Info` may contain a free-form string offering more detail on the particular event. This is especially relevant for `Other` kinds.
 - `Flag` denotes some specific mutually-exclusive (events cannot have two flags) meta-information. This may have expanded (refer to [the API docs]!) but as of writing:
-  - `Flag::Notice` is used for events emitted as part of the [`NoticeEvents`](./Configuration#NoticeEvents) option.
-  - `Flag::Ongoing` is used for events emitted as part of the [`OngoingEvents`](./Configuration#OngoingEvents) option.
+  - `Flag::Notice` is used for events emitted as part of the [`NoticeEvents`](./Configuration#noticeevents) option.
+  - `Flag::Ongoing` is used for events emitted as part of the [`OngoingEvents`](./Configuration#ongoingevents) option.
   - `Flag::Rescan` is used to indicate that some events may have been missed (see [details on the API docs]).
 
 Note especially that an `Other` event may have a `Flag` and no `Info`, or even nothing at all (though that is likely a bug): write your code carefully to cope.
