@@ -56,13 +56,21 @@ Fanotify requires `CAP_SYS_ADMIN`, which is equivalent in most ways to *root*. W
 
 === Choosing the right backend
 
-macOS has *two* native platforms: FSEvent and kqueue. By default, Notify uses kqueue. FSEvent has to be explicitly opted into.
+
+macOS has *two* native platforms: FSEvent and kqueue. By default, Notify uses FSEvent.
+
+____
+OUTDATED:
+
+By default, Notify uses kqueue. FSEvent has to be explicitly opted into.
 
 The *FSEvent* platform is designed "for passively monitoring a large tree of files for changes." ^[https://developer.apple.com/library/archive/documentation/Darwin/Conceptual/FSEvents_ProgGuide/TechnologyOverview/TechnologyOverview.html#//apple_ref/doc/uid/TP40005289-CH3-SW1[apple]]^ Events may be batched, missed, delivered out of order. This is not a mere possibility: this is how this platform works, and there is no workaround. The way FSEvent is _meant_ to be used is as *an advisory that something has changed*, prompting a manual rescan of the watched directory or tree.
 
 The *kqueue* platform is a much older interface, originating in BSD systems, ^[https://en.wikipedia.org/wiki/Kqueue[wiki]]^ more powerful but also more demanding. With kqueue, a handle is obtained for every object to be watched, and an event stream is requested to be directed to a particular "queue" through the kernel. When an object (a file or directory) changes, events are immediately emitted. There are no platform facilities for automatically watching a tree of objects: Notify has to do this by itself.
 
 Taking these characteristics into account, FSEvent does not function as a typical user of this library would expect at all. Thus, Notify's choice of kqueue. If your usecase would benefit from FSEvent's way of things, you can opt into it, through the https://crates.io/crates/notify-backend-fsevent[notify-backend-fsevent] crate.
+____
+
 
 
 === FSEvent security model
