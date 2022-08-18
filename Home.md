@@ -3,7 +3,7 @@ _Note: this documentation is not valid for 4.0 and lower. This notice will be re
 ## Getting started
 
 - **[Install and basic use](..#installation)**
-- ~~[Upgrading from 4.0 to 5.0](./Upgrading-from-4.0-to-5.0)~~
+- ~~[Upgrading from 4.0 to 5.0](./Upgrading-from-4.0-to-5.0)~~ See [here](https://github.com/notify-rs/notify/blob/main/UPGRADING_V4_TO_V5.md)
 
 ## Further along
 
