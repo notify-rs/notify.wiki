@@ -1,7 +1,5 @@
 # The entries in this wiki are out of date and may be wrong. Some of the technical details are still applicable.
 
-_Note: this documentation is not valid for 4.0 and lower. This notice will be removed once 5.0 lands._
-
 ## Getting started
 
 - **[Install and basic use](..#installation)**
