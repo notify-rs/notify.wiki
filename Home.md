@@ -1,4 +1,4 @@
-# The entries in this _wiki are out of date _and may be wrong. Some of the technical details are still applicable.
+# The entries in this _wiki are out of date_ and may be wrong. Some of the technical details are still applicable.
 
 ## Getting started
 
